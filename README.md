@@ -213,6 +213,7 @@ The following improvements were made:
 - Confirmed the favicon and relative file path.
 - Tested the webpage using Chrome's mobile device tools.
 - Validated the revised HTML with zero errors and warnings.
+- Captured updated screenshoots as supporting evidence.
 
 ## Submission Evidence
 
@@ -254,6 +255,31 @@ in the Theory Questions and Answers section above.
 ## GitHub Repository
 
 [View Source Code](https://github.com/favi-oj/digihub-html-fix-the-head)
+
+## Published Website Verification
+
+The assignment has been successfully deployed using GitHub Pages.
+
+### Published Website Preview
+
+![Published Website](screenshots/published-website-revised.png)
+
+### Published HTML Validation
+
+The published webpage was checked using the W3C Nu
+HTML Checker.
+
+- Errors: 0
+- Warnings: 0
+- Status: Passed
+
+![Published HTML Validation](screenshots/published-html-validation.png)
+
+### Final Submission Links
+
+- [GitHub Repository](https://github.com/favi-oj/digihub-html-fix-the-head)
+- [Live Website](https://favi-oj.github.io/digihub-html-fix-the-head/)
+- [Validate Published Website](https://validator.w3.org/nu/?doc=https%3A%2F%2Ffavi-oj.github.io%2Fdigihub-html-fix-the-head%2F)
 
 ## Conclusion
 
